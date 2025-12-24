@@ -1,0 +1,15 @@
+.home-sec {
+    background-color: #1ABC9C;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+.home-sec h2{
+    font-size: 35px;
+    font-weight: bold;
+}
+.home-sec p{
+    font-size: 16px;
+    font-weight: 400;
+}

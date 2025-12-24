@@ -1,0 +1,33 @@
+.footer {
+  width: 100%;
+  background-color: #2c3e50; 
+  color: white;
+}
+
+.container-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-sec > div {
+  flex: 1;
+  min-width: 250px;
+  margin-bottom: 1rem;
+}
+
+.icons span {
+  margin-right: 10px;
+  font-size: 18px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  padding: 5px;
+  border: 1px solid white;
+}
+
+.copy {
+  background-color: #1A252F;
+  text-align: center;
+  padding: 1rem 0;
+}

@@ -1,0 +1,18 @@
+.about-sec{
+    color:white;
+    align-items: center;
+    justify-content: center;
+    min-height: 100%;
+}
+.con{
+    background-color: #1ABC9C;
+
+}
+.about-sec h2{
+    font-size: 45px;
+    font-weight: bold;
+    
+}
+.about-sec p{
+
+}

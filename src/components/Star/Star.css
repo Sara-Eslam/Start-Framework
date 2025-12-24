@@ -1,0 +1,36 @@
+
+.shape{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin: 15px 0;
+
+}
+.line {
+  width: 120px;
+  height: 4px;
+}
+
+.star-container.white .line {
+  background-color: white;
+}
+
+.star-container.white i {
+  color: white;
+}
+.star-container.white h2 {
+  color: white;
+}
+.star-container.dark .line {
+  background-color: #2c3e50;
+}
+
+.star-container.dark i {
+  color: #2c3e50;
+}
+.star-container.dark h2{
+  color: #2c3e50;
+  font-weight: bold;
+  font-size: 40px;
+}
